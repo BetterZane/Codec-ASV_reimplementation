@@ -1,0 +1,1 @@
+nohup python -u trainECAPAModel.py > /home/zhengliang/EIE590/proj/Codec-ASV_reimplementation/saved_exps/run.log 2>&1 &

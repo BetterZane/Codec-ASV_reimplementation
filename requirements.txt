@@ -1,0 +1,9 @@
+encodec==0.1.1
+matplotlib==3.5.1
+numpy==1.22.4
+scikit_learn==1.7.2
+scipy==1.16.2
+soundfile==0.13.1
+torch==2.6.0
+torchaudio==2.6.0
+tqdm==4.66.3
